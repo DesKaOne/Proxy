@@ -5,3 +5,6 @@ backup*
 dead
 new
 proxy-master-dev
+test
+check.py
+mainv2.py
